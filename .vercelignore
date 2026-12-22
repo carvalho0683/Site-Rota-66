@@ -1,0 +1,15 @@
+# Excluído do upload da Vercel (o .gitignore não vale para `vercel deploy`)
+node_modules/
+.git/
+.vercel/
+.env*
+
+# Material de trabalho do cliente (não vai ao ar)
+assets/img/video barrbearia.html
+assets/img/video barrbearia_files/
+
+# Docs internos
+plans/
+code.txt
+DEPLOY-CHECKLIST.md
+apresentacao/

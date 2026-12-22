@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output (gerado por npm run build — versionar é opcional,
+# mas mantido no repo para deploy sem build se necessário)
+# assets/css/styles.css
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# Material de trabalho (não vai ao deploy)
+code.txt
+plans/
+assets/img/video barrbearia.html
+assets/img/video barrbearia_files/
+
+# Apresentação ao cliente (as capturas são regeneráveis pelo script)
+apresentacao/_validacao/
+apresentacao/_cap/
+apresentacao/img/*.png
+
+.vercel
+.env*
